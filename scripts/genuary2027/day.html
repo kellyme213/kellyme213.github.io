@@ -1,0 +1,15 @@
+<html>
+     <head>
+      </head>
+      <body>
+          <script src = "../genuary/p5.min.js"> </script>
+          <script src = "./day1.js"> </script>
+      </body>
+      <script>
+          let params = new URL(document.location.toString()).searchParams;
+          let day = parseInt(params.get("day"));
+          let str = "new p5(day" + day + ");";
+          eval(str);
+      </script>
+</html>
+

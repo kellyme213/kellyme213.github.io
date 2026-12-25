@@ -67,6 +67,7 @@ function generateArtHeader()
 	var section = createHeaderSection("Art");
 	var sectionContent = document.createElement("DIV");
 	sectionContent.className = "headerContent";
+    sectionContent.appendChild(createLink("Genuary 2027", "genuary2027.html", "g27Bar"));
     sectionContent.appendChild(createLink("Genuary 2025", "genuary2025.html", "g25Bar"));
 	sectionContent.appendChild(createLink("ProcGenArt", "pga.html", "pgaBar"));
 	sectionContent.appendChild(createLink("3D Modeling", "modeling.html", "modelingBar"));
